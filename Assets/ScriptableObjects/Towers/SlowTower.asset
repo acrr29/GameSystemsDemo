@@ -15,16 +15,16 @@ MonoBehaviour:
   displayName: Slow Tower
   prefab: {fileID: 9215399825038353361, guid: 6ba284bec90484e47a36039b5a2e8b44, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
-  cost: 100
-  sellValue: 75
+  cost: 600
+  sellValue: 225
   range: 5
-  fireRate: 5
+  fireRate: 0.5
   damage: 0
-  projectileSpeed: 5
+  projectileSpeed: 3
   targetMode: 0
   effectType: 1
-  slowMultiplier: 0.1
-  slowDuration: 2
+  slowMultiplier: 0.2
+  slowDuration: 1
   poisonDamagePerTick: 2
   poisonDuration: 4
   poisonTickRate: 1
@@ -35,14 +35,14 @@ MonoBehaviour:
   burnDamagePerTick: 5
   burnDuration: 2
   burnTickRate: 0.5
-  resourceGain: 5
-  resourceInterval: 5
+  resourceGain: 8
+  resourceInterval: 10
   upgradeLevels:
   - levelName: Level 2
-    upgradeCost: 100
+    upgradeCost: 600
     damageBonus: 0
     rangeBonus: 1
-    fireRateBonus: 1
+    fireRateBonus: 0
     splashDamageBonus: 0
     splashRadiusBonus: 0
     slowMultiplierBonus: 0.1

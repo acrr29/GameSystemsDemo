@@ -15,7 +15,7 @@ MonoBehaviour:
   displayName: Resource Tower
   prefab: {fileID: 9215399825038353361, guid: 3aa49dac0a4b5ec46836b06f3e538871, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
-  cost: 100
+  cost: 1200
   sellValue: 75
   range: 0
   fireRate: 0
@@ -24,22 +24,22 @@ MonoBehaviour:
   targetMode: 0
   effectType: 6
   slowMultiplier: 0.1
-  slowDuration: 2
-  poisonDamagePerTick: 2
-  poisonDuration: 4
-  poisonTickRate: 1
+  slowDuration: 1
+  poisonDamagePerTick: 1
+  poisonDuration: 2
+  poisonTickRate: 1.5
   splashRadius: 1.5
   splashDamage: 10
   splashImpactPrefab: {fileID: 827713800285731280, guid: c339da8396c4b5c49b767d055b6d8b98, type: 3}
-  stunDuration: 1
-  burnDamagePerTick: 5
-  burnDuration: 2
-  burnTickRate: 0.5
-  resourceGain: 5
-  resourceInterval: 5
+  stunDuration: 0.7
+  burnDamagePerTick: 3
+  burnDuration: 1
+  burnTickRate: 1
+  resourceGain: 8
+  resourceInterval: 10
   upgradeLevels:
   - levelName: Level 2
-    upgradeCost: 100
+    upgradeCost: 1200
     damageBonus: 0
     rangeBonus: 0
     fireRateBonus: 0

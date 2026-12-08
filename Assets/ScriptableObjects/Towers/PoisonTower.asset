@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 963b3362e8c2db245af80a4cf3f7af2c, type: 3}
   m_Name: PoisonTower
   m_EditorClassIdentifier: Assembly-CSharp::TowerData
-  displayName: Poison Tower
-  prefab: {fileID: 9215399825038353361, guid: 3f5f8d9f99bc7b94c83087d4c089d07e, type: 3}
+  displayName: Damage Tower
+  prefab: {fileID: 9215399825038353361, guid: acd9e56f72583bf46b60868e217283ef, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
-  cost: 100
-  sellValue: 75
+  cost: 300
+  sellValue: 150
   range: 5
   fireRate: 5
   damage: 0
@@ -39,7 +39,7 @@ MonoBehaviour:
   resourceInterval: 5
   upgradeLevels:
   - levelName: Level 2
-    upgradeCost: 100
+    upgradeCost: 350
     damageBonus: 0
     rangeBonus: 0.3
     fireRateBonus: 0.3
@@ -47,9 +47,9 @@ MonoBehaviour:
     splashRadiusBonus: 0
     slowMultiplierBonus: 0
     slowDurationBonus: 0
-    poisonDamagePerTickBonus: 1
-    poisonDurationBonus: 1
-    poisonTickRateMultiplier: 0.3
+    poisonDamagePerTickBonus: 0
+    poisonDurationBonus: 0
+    poisonTickRateMultiplier: 1
     stunDurationBonus: 0
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0
